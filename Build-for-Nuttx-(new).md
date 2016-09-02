@@ -66,10 +66,10 @@ If tis error occurs when building IoT.js, you should define preprocessor variabl
 
 cmake/config.cmake:
 ```cmake
+  set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -std=c++11")
+ set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -fno-exceptions")
++set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -DCONFIG_WCHAR_BUILTIN")
  set(IOTJS_CFLAGS "${IOTJS_CFLAGS} ${CFLAGS_COMMON}")
- set(IOTJS_CFLAGS "${IOTJS_CFLAGS} ${CMAKE_CXX_FLAGS}")
-+set(IOTJS_CXX_FLAGS "${IOTJS_CXX_FLAGS} -DCONFIG_WCHAR_BUILTIN")
- set(IOTJS_LINK_FLAGS "${CMAKE_EXE_LINKER_FLAGS}")
 ```
 
 ##### unknown type name 'wint_t'
