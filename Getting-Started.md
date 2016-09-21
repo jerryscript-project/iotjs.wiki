@@ -12,13 +12,13 @@ There is a script to help you build IoT.js called "[build.py](../tools/build.py)
 ### Supported platforms
 Current supported platforms are **Linux and NuttX**
 
-* [Build for Linux](Build-for-Linux.md): Ubuntu 14.04 is used as a base platform.
-* [Build for NuttX](Build-for-NuttX.md): NuttX 7.9 (Feb 15, 2015)
-* [Build for Nuttx (new)](Build-for-NuttX-(new).md): NuttX latest version
+* [Build for Linux](Build-for-Linux): Ubuntu 14.04 is used as a base platform.
+* [Build for NuttX](Build-for-NuttX): NuttX 7.9 (Feb 15, 2015)
+* [Build for Nuttx (new)](Build-for-NuttX-(new)): NuttX latest version
 * Raspberry Pi 2
-    * [Setting Raspberry Pi 2](Setting-Raspberry-Pi-2.md)
-    * [Build for ARM Linux (RPi2)](Build-for-ARM-Linux-(RPi2).md)
-* [Build for Intel Edison with mraa](Build-for-Edison-with-mraa.md)
+    * [Setting Raspberry Pi 2](Setting-Raspberry-Pi-2)
+    * [Build for ARM Linux (RPi2)](Build-for-ARM-Linux-(RPi2))
+* [Build for Intel Edison with mraa](Build-for-Edison-with-mraa)
 
 ##### Platforms to support
 * OSX 10.10 as development host
