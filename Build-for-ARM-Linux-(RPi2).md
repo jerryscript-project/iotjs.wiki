@@ -1,4 +1,4 @@
-It's not that different for ARM-Linux targets. It's almost same as the [Build for Linux](Build-for-Linux.md) page.
+It's not that different for ARM-Linux targets. It's almost same as the [Build for Linux](Build-for-Linux) page.
 
 
 ### Prerequisite

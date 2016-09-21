@@ -1,6 +1,6 @@
 ### About this page
 
-Please read this page as historical information and follow the [Build-for-Nuttx-(new)](Build-for-NuttX-\(new\).md) page for actual build and flashing. IoT.js has changed, so some parts won't be compiled with the previous versions of NuttX.
+Please read this page as historical information and follow the [Build-for-Nuttx-(new)](Build-for-NuttX-\(new\)) page for actual build and flashing. IoT.js has changed, so some parts won't be compiled with the previous versions of NuttX.
 
 ### Overall steps to build for NuttX
 1. Get the sources
@@ -60,7 +60,7 @@ There are two USB Connections on the Target board. USB mini CN1 and USB micro CN
 
 ### 1. Get the sources
 
-If you haven't read the [Build for Linux](Build-for-Linux.md) page, it would be better to read it first. Some explanations may be skipped in this document.
+If you haven't read the [Build for Linux](Build-for-Linux) page, it would be better to read it first. Some explanations may be skipped in this document.
 
 
 #### Directory structure
@@ -165,7 +165,7 @@ Select items as follows and change to your address
 
 ### 3. Build IoT.js with libuv and JerryScript
 
-As noted in the [Build for Linux](Build-for-Linux.md) page, you need to give additional options for NuttX.
+As noted in the [Build for Linux](Build-for-Linux) page, you need to give additional options for NuttX.
 
 ```
 --target-arch=arm
