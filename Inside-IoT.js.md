@@ -197,7 +197,7 @@ Builtin modules are initialized during [intializing step of IoT.js](#life-cycle-
 ### Native module
 
 The [basic modules and extended modules](https://github.com/Samsung/iotjs/wiki/IoT.js-API-Reference) provided by IoT.js are called 'native module' because it will be included IoT.js as binary format.(not as script).
-There is a [tool](https://github.com/Samsung/iotjs/blob/master/tools/js2c.pl) that transfer Javascript script source file into C++ header file.
+There is a [tool](https://github.com/Samsung/iotjs/blob/master/tools/js2c.py) that transfer Javascript script source file into C++ header file.
 
 Usually a native module needs help from couple of [builtin](#builtin) modules which are implemented in C/C++ thus able to access underlying system.
 
