@@ -37,7 +37,7 @@ Current supported platforms are **Linux and NuttX**
 
 
 ### Supporting direct H/W control
-We may need to control `things` directly from ECMAScript code. How can we make it possible? Let's first describe it at [GPIO API](IoT.js-API:-GPIO) page.
+We may need to control `things` directly from ECMAScript code. How can we make it possible? Let's first describe it at [GPIO API](IoT.js-API-GPIO) page.
 
 ### IoT.js Package
 IoT.js also uses NPM tool, node package manager, as for package development and sharing. Visit the [IoT.js package](IoT.js-Package-(outdated)) page for more information.
