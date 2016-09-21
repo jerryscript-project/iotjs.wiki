@@ -13,7 +13,7 @@
  - [IoT.js API Reference](IoT.js API Reference)
 - [Getting Involved](Getting Involved)
  - [Inside IoT.js](Inside IoT.js)
- - [Coding Style Guideline](Coding_Style_Guideline)
+ - [Coding Style Guideline](Coding Style Guideline)
  - [Development Process](Development-Process)
 
 
