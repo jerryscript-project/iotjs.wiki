@@ -79,4 +79,3 @@ cd /home/root
 ## Optional steps
 
 For better experiences in Edison, you can upgrade its firmware to the latest version. See https://software.intel.com/en-us/flashing-your-firmware-edison for more details.
-
