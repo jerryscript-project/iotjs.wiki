@@ -7,7 +7,7 @@ IoT.js is built based on JerryScript(lightweight JavaScript engine) and libuv fo
 * libuv: https://github.com/Samsung/libuv.git
 
 ### Build script
-There is a script to help you build IoT.js called "[build.py](../tools/build.py)" in source repository.
+There is a script to help you build IoT.js called "[build.py](https://github.com/Samsung/iotjs/blob/master/tools/build.py)" in source repository.
 
 ### Supported platforms
 Current supported platforms are **Linux and NuttX**
