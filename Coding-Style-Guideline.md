@@ -1,6 +1,6 @@
 # Coding Style Guideline for C/C++
 
-This coding standard is based on google c++ coding standard(https://google-styleguide.googlecode.com/svn/trunk/cppguide.html)
+This coding standard is based on google c++ coding standard(https://google.github.io/styleguide/cppguide.html)
 
 
 ## Header Files
@@ -173,7 +173,7 @@ Use either // or /* */ style comments. However, // style is much prefered.
 
 # Coding Style Guideline for Javascript
 
-This coding standard is based on google javascript coding standard(https://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
+This coding standard is based on google javascript coding standard(https://google.github.io/styleguide/javascriptguide.xml)
 
 # Javascript Language Rules
 
