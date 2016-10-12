@@ -17,7 +17,7 @@ Current supported platforms are **Linux and NuttX**
 * [Build for Nuttx (new)](Build-for-NuttX-(new)): NuttX latest version
 * Raspberry Pi 2
     * [Setting Raspberry Pi 2](Setting-Raspberry-Pi-2)
-    * [Build for ARM Linux (RPi2)](Build-for-ARM-Linux-(RPi2))
+    * [Build for Raspberry Pi 2](Build-for-RPi2)
 * [Build for Intel Edison with mraa](Build-for-Edison-with-mraa)
 
 ##### Platforms to support
@@ -35,15 +35,12 @@ Current supported platforms are **Linux and NuttX**
     * Intel Edison
     * (and your contributions including above plans)
 
+We will support the correct behavior of APIs for above environments. However, since IoT.js is targeting various kind IoT devices and platforms, single implementation cannot be the best practice for every environments. Therefore embedders should be in charge of optimization for their own environments. For more details on optimization, see the [Optimization Tips](Optimization-Tips) page.
 
-### Supporting direct H/W control
-We may need to control `things` directly from ECMAScript code. How can we make it possible? Let's first describe it at [GPIO API](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-GPIO) page.
+### Advanced Topics
+You can refer to [Writing new IoT.js builtin module](Writing-New-Builtin-Module) and [Optimization Tips](Optimization-Tips) pages for detailed information.
 
-### IoT.js Package
-IoT.js also uses NPM tool, node package manager, as for package development and sharing. Visit the [IoT.js package](IoT.js-Package-(outdated)) page for more information.
-
-#### When something goes wrong
+### When something goes wrong
 Please read the [Logging IoT.js execution](Logging-IoT.js-execution) page how to display and add log messages while developing.
-
 
 ### [IoT.js API Reference](IoT.js-API-Reference)
