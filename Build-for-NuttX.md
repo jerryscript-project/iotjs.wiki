@@ -51,7 +51,7 @@ $ brew install gcc-arm-none-eabi libusb minicom
 To generate headers which is required to build IoT.js, for the first time, you need to build NuttX at least once. This time nuttx build will be failed. But don't worry at this time. After one execution, you don't need this sequence any more.
 
 #### Follow the instruction
-* [STM32F4-discovery](../targets/nuttx-stm32f4/README.md)
+* [STM32F4-discovery](https://github.com/Samsung/iotjs/blob/master/targets/nuttx-stm32f4/README.md)
 
 
 ### 3. Build IoT.js for NuttX
@@ -84,7 +84,7 @@ libhttparser.a libiotjs.a libjerrycore.a libtuv.a
 This time make command for NuttX has to be successful unlike above.
 
 #### Follow the instruction
-* [STM32F4-discovery](../targets/nuttx-stm32f4/README.md)
+* [STM32F4-discovery](https://github.com/Samsung/iotjs/blob/master/targets/nuttx-stm32f4/README.md)
 
 ### 5. Run IoT.js
 
