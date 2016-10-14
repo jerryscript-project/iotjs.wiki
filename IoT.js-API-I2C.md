@@ -1,0 +1,1 @@
+IoT.js provides I2C module.
