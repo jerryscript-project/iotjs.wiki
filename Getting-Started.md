@@ -13,8 +13,7 @@ There is a script to help you build IoT.js called "[build.py](https://github.com
 Current supported platforms are **Linux and NuttX**
 
 * [Build for Linux](Build-for-Linux): Ubuntu 14.04 is used as a base platform.
-* [Build for NuttX](Build-for-NuttX): NuttX 7.9 (Feb 15, 2015)
-* [Build for Nuttx (new)](Build-for-NuttX-(new)): NuttX latest version
+* [Build for NuttX](Build-for-NuttX)
 * Raspberry Pi 2
     * [Setting Raspberry Pi 2](Setting-Raspberry-Pi-2)
     * [Build for Raspberry Pi 2](Build-for-RPi2)
@@ -43,4 +42,4 @@ You can refer to [Writing new IoT.js builtin module](Writing-New-Builtin-Module)
 ### When something goes wrong
 Please read the [Logging IoT.js execution](Logging-IoT.js-execution) page how to display and add log messages while developing.
 
-### [IoT.js API Reference](IoT.js-API-Reference)
+### [IoT.js API Reference](IoT.js-API-reference)
