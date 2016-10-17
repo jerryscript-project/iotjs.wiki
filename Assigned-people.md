@@ -5,4 +5,5 @@
 * yichoi (Steering Committee, Project main contact)
 
 #### Committers
-* chokobole 
+* chokobole
+* nova0821
