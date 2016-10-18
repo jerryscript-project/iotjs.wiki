@@ -27,6 +27,12 @@ maximum 80 characters in a line.
 ### Indentation
 2 space indent at a time. Do not use a tab for indentation.
 
+### Vertical whitespace
+Minimize use of vertical whitespace.
+
+This is more a principle than a rule: don't use blank lines when you don't have to. In particular, don't put more than one or two blank lines between functions, resist starting functions with a blank line, don't end functions with a blank line, and be discriminating with your use of blank lines inside functions.
+
+
 ### Function call
 Write a function call all in a line if it fits. If not, break it into multiple lines aligned with the first argument.
 Do not insert spaces after open paren and before close paren.
