@@ -20,7 +20,7 @@
 * REPL
 * UDP/Datagram
 * URL
-* [(I2C)](IoT.js-API-I2C)
+* [(I2C)](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-I2C)
 * (SPI)
 
 *() not supported by node.js
