@@ -8,3 +8,4 @@
 * chokobole
 * nova0821
 * glistening
+* hs0225
