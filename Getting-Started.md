@@ -14,9 +14,7 @@ Current supported platforms are **Linux and NuttX**
 
 * [Build for Linux](Build-for-Linux): Ubuntu 14.04 is used as a base platform.
 * [Build for NuttX](Build-for-NuttX)
-* Raspberry Pi 2
-    * [Setting Raspberry Pi 2](Setting-Raspberry-Pi-2)
-    * [Build for Raspberry Pi 2](Build-for-RPi2)
+* [Build for Raspberry Pi 2](Build-for-RPi2)
 
 ##### Platforms to support
 * OSX 10.10 as development host
