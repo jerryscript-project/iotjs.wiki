@@ -18,6 +18,6 @@
 * [(I2C)](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-I2C)
 * [(PWM)](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-PWM)
 * (SPI)
-* UDP/Datagram(https://github.com/Samsung/iotjs/wiki/IoT.js-API:-DGRAM)
+* [UDP/Datagram](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-DGRAM)
 
 *() not supported by node.js
