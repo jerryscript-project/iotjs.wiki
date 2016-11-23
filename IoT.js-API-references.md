@@ -9,7 +9,6 @@
 * [Modules](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-Module)
 * [Net](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-Net)
 * [Process](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-Process)
-* [Stream](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-Stream)
 * [Timers](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-Timers)
 
 ## Extended API
@@ -19,5 +18,8 @@
 * [(PWM)](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-PWM)
 * (SPI)
 * [UDP/Datagram](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-DGRAM)
+
+## Abstract Interfaces
+* [Stream](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-Stream)
 
 *() not supported by node.js
