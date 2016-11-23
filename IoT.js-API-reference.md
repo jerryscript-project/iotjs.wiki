@@ -11,16 +11,13 @@
 * [Process](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-Process)
 * [Stream](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-Stream)
 * [Timers](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-Timers)
-* [(GPIO)](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-GPIO)
 
 ## Extended API
-* CoAP
-* Console
-* Encoding
-* REPL
-* UDP/Datagram
-* URL
+* (BLE)
+* [(GPIO)](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-GPIO)
 * [(I2C)](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-I2C)
+* [(PWM)](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-PWM)
 * (SPI)
+* UDP/Datagram(https://github.com/Samsung/iotjs/wiki/IoT.js-API:-DGRAM)
 
 *() not supported by node.js
