@@ -10,7 +10,7 @@
 - [Developer's Guide](Developer's Guide)
  - [Getting Started](Getting Started)
  - [Developer Tutorial](Developer Tutorial)
- - [IoT.js API Reference](IoT.js API Reference)
+ - [IoT.js API Reference](IoT.js API References)
 - [Getting Involved](Getting Involved)
  - [Inside IoT.js](Inside IoT.js)
  - [Coding Style Guideline](Coding Style Guideline)
