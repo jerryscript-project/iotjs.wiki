@@ -79,4 +79,4 @@ You can refer to [Writing new IoT.js builtin module](Writing-New-Builtin-Module)
 ### When something goes wrong
 Please read the [Logging IoT.js execution](Logging-IoT.js-execution) page how to display and add log messages while developing.
 
-### [IoT.js API Reference](IoT.js-API-reference)
+### [IoT.js API Reference](IoT.js-API-references)
