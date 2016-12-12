@@ -12,12 +12,14 @@
 * [Timers](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-Timers)
 
 ## Extended API
+* [(ADC)](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-ADC)
 * (BLE)
 * [(GPIO)](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-GPIO)
 * [(I2C)](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-I2C)
 * [(PWM)](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-PWM)
 * (SPI)
 * [UDP/Datagram](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-DGRAM)
+* [(UART)](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-UART)
 
 ## Abstract Interfaces
 * [Stream](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-Stream)
