@@ -19,7 +19,6 @@
 * [(PWM)](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-PWM)
 * (SPI)
 * [UDP/Datagram](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-DGRAM)
-* [(UART)](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-UART)
 
 ## Abstract Interfaces
 * [Stream](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-Stream)
