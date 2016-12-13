@@ -29,7 +29,7 @@ This document assumes 'harmony' as the root directory. _JerryScript_, _libtuv_ a
 You need to install some packages to build IoT.js, as follows;
 
 ```
-sudo apt-get install gyp cmake build-essential valgrind
+sudo apt-get install gyp cmake build-essential valgrind libbluetooth-dev
 ```
 
 gcc/g++ compiler 4.8 or higher versions are required to compile. If you don't know how to do it, you can get some help from [how-to-install-gcc-4-8](http://askubuntu.com/questions/271388/how-to-install-gcc-4-8) or google.
@@ -76,6 +76,8 @@ link_flag
 external-include-dir
 external-static-lib
 external-shared-lib
+iotjs-include-module
+iotjs-exclude-module
 jerry-cmake-param
 jerry-compile-flag
 jerry-link-flag
@@ -103,6 +105,19 @@ Options that may need explanations.
 * nuttx-home: it's NuttX platform specific, to tell where the NuttX configuration and header files are.
 
 If you want to know more details about options, please check the [Build Script](https://github.com/Samsung/iotjs/wiki/Build%20Script) page.
+
+
+#### Include extended module
+There are two ways to include [extended module](IoT.js-API-reference).
+
+The first way is to modify a property value of module in `build.config` file. You can move a module name from 'exclude' to 'include'.
+
+The second way is by using build options which is `--iotjs-include-module`.
+If you enter several modules, separate them with a comma.
+
+```
+./tools/build.py --iotjs-include-module=dgram,pin,gpio
+```
 
 
 #### Options example
