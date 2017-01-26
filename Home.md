@@ -9,7 +9,7 @@ Welcome to the IoT.js!
 > lightweight JavaScript interpreter ['JerryScript'](https://github.com/jerryscript-project/jerryscript)
 > and libtuv for event driven(non-blocking I/O model) similar to node.js.
 
-- [License](License.md)
+- [License](License)
 <br>
 
 
