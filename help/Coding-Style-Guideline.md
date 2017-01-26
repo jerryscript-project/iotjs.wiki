@@ -22,7 +22,7 @@ but modified due to some difference between C and C++.
 When this guideline is ambiguous, just follow the result of running `./tools/check_tidy.py`
 
 ## Validated Struct
-Use [Validated Struct](../devs/Inside-IoT.js-Validated-Struct.md) whenever possible, for encapsulation and validity check.
+Use [Validated Struct](Inside-IoT.js-Validated-Struct) whenever possible, for encapsulation and validity check.
 
 ## Header Files
 

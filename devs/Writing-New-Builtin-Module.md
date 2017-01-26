@@ -14,7 +14,7 @@ Contents:
     * Wrapping native object with JS object
     * Callback
 
-You can see more information on the [Optimization Tips](Optimization-Tips.md) page.
+You can see more information on the [Optimization Tips](Optimization-Tips) page.
 
 It will be easier to write a new IoT.js module if you have background on:
 

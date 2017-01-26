@@ -180,7 +180,7 @@ Registers cb for 'timeout' event and set socket's timeout value to ms. This even
 
 ## Class: http.IncomingMessage
 
-http.IncomingMessage inherits [`Stream.readable`](IoT.js-API:-Stream.md)
+http.IncomingMessage inherits [`Stream.readable`](IoT.js-API:-Stream)
 
 ### Event
 #### 'end'

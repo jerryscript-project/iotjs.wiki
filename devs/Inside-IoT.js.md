@@ -26,11 +26,11 @@ This core layer plays a central role in this project providing upper layer with 
 [IoT.js Core](#iotjs-core) section deals with the layer in detail.
 
 IoT.js provides APIs for user applications to help creating IoT friendly services.
-You can see the list of API from [IoT.js API Reference](../api/IoT.js-API-reference.md).
+You can see the list of API from [IoT.js API Reference](IoT.js-API-reference).
 
 # Javascript Binding
 
-Many modern Javascript Engines come with [embedding API](#embedding-api) to provide functionality for compiling and executing Javascript program, accessing Javascript object and its value, handling errors, managing lifecyles of objects and so on. 
+Many modern Javascript Engines come with [embedding API](#embedding-api) to provide functionality for compiling and executing Javascript program, accessing Javascript object and its value, handling errors, managing lifecyles of objects and so on.
 
 You can think of Javascript binding layer as an interface between upper layer (IoT.js core) and  underlying Javascript engine.
 Although IoT.js only supports JerryScript for now, there will be a chance that we extend supporting Javascript engine (such as [Duktape](http://duktape.org/) or [V8](https://code.google.com/p/v8/)) in the future.
@@ -82,7 +82,7 @@ You may write code like this:
   iotjs_jval_t* jobject = (iotjs_jval_t*)malloc(sizeof(iotjs_jval_t)); // Not allowed
 ```
 
-Unfortunately, we strongly do not recommend that kind of pattern. We treat pointer-types variables in special way. (See [Validated Struct](Inside-IoT.js-Validated-Struct.md) for more details.)
+Unfortunately, we strongly do not recommend that kind of pattern. We treat pointer-types variables in special way. (See [Validated Struct](Inside-IoT.js-Validated-Struct) for more details.)
 
 To achieve your wish, we recommend using `iotjs_jobjectwrap_t` for that purpose.
 `iotjs_jobjectwrap_t` is kind of weak pointer to a Javascript Object.
@@ -165,8 +165,8 @@ The process of IoT.js can be summarized as follow:
 1. Initialize JerryScript engine.
 2. Execute empty script
  * Create initial Javascript context.
-3. Initialize builtin modules. 
- * Create builin modules including ['process'](../api/IoT.js-API-Process.md).
+3. Initialize builtin modules.
+ * Create builin modules including ['process'](IoT.js-API-Process).
 4. Evaluate ['iotjs.js'](../../src/js/iotjs.js).
  * Generate entry function.
 5. Run the entry function passing 'process'.
@@ -189,7 +189,7 @@ Builtin modules are initialized during [intializing step of IoT.js](#life-cycle-
 
 ## Native module
 
-The [basic modules and extended modules](../api/IoT.js-API-reference.md) provided by IoT.js are called 'native module' because it will be included IoT.js as binary format.(not as script).
+The [basic modules and extended modules](IoT.js-API-reference) provided by IoT.js are called 'native module' because it will be included IoT.js as binary format.(not as script).
 There is a [tool](../../tools/js2c.py) that transfer Javascript script source file into C file.
 
 Usually a native module needs help from couple of [builtin](#builtin) modules which are implemented in C thus able to access underlying system.
@@ -222,7 +222,7 @@ You can find main loop of the program at the file ['iotjs.c'](../../src/iotjs.c)
   } while (more);
 ```
 
-While running a IoT.js application, it could make requests for I/O operations using [IoT.js API](../api/IoT.js-API-reference.md).
+While running a IoT.js application, it could make requests for I/O operations using [IoT.js API](IoT.js-API-reference).
 For example, You can write a code for opening 'hello.txt' file and printing file descriptor out like this:
 ```js
 fs.open('hello.txt', 'r', function(err, fd) {
