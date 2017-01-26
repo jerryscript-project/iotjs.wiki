@@ -49,7 +49,7 @@ If given path is not exist, build.py will create it.
 
 --
 #### `--clean`
-With given this option, build.py will claer all the build directory before start new build.
+With given this option, build.py will clear all the build directory before start new build.
 
 ```
 ./tools/build.py --clean

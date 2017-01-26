@@ -21,7 +21,7 @@ Hello, world!
 
 Pretty simple. But where did `console` come from? `console` is not defined in Global Object according to ECMAScript spec.
 
-The answer is `console` is a builtin module so it should have been `require`ed. However, `console` is a special case so we can use it directly without `require`. This is about Module System which We will cover later.
+The answer is `console` is a builtin module so it should have been `require`ed. However, `console` is a special case so we can use it directly without `require`. This is about Module System which we will cover later.
 
 #### File Reader
 To read a file, we need to import *File System* module.

@@ -18,7 +18,7 @@ Inside IoT.js
 
 # Design
 
-IoT.js is built on top of [JerryScript](http://samsung.github.io/jerryscript) and [libuv](http://libuv.org). JerryScript is a lightweight Javascript engine intended to run on small devices for IoT and libuv is a library for supporting asynchronous I/O. There is a layer that binds JerryScript and libuv to IoT.js.
+IoT.js is built on top of [JerryScript](http://jerryscript.net/) and [libuv](http://libuv.org). JerryScript is a lightweight Javascript engine intended to run on small devices for IoT and libuv is a library for supporting asynchronous I/O. There is a layer that binds JerryScript and libuv to IoT.js.
 We will deals with the layer in [Javascript Binding](#javascript-binding) and [libuv Binding](#javascript-binding) section on this document respectively.
 
 IoT.js core layer locates above these binding layer.
@@ -26,7 +26,7 @@ This core layer plays a central role in this project providing upper layer with 
 [IoT.js Core](#iotjs-core) section deals with the layer in detail.
 
 IoT.js provides APIs for user applications to help creating IoT friendly services.
-You can see the list of API from [IoT.js API Reference](https://github.com/Samsung/iotjs/wiki/IoT.js%20API%20Reference).
+You can see the list of API from [IoT.js API Reference](../api/IoT.js-API-reference.md).
 
 # Javascript Binding
 
@@ -35,7 +35,7 @@ Many modern Javascript Engines come with [embedding API](#embedding-api) to prov
 You can think of Javascript binding layer as an interface between upper layer (IoT.js core) and  underlying Javascript engine.
 Although IoT.js only supports JerryScript for now, there will be a chance that we extend supporting Javascript engine (such as [Duktape](http://duktape.org/) or [V8](https://code.google.com/p/v8/)) in the future.
 For this reason, we want to keep the layer independent from a specific Javascript engine.
-You can see interface of the layer in [iotjs_binding.h](https://github.com/Samsung/iotjs/blob/master/src/iotjs_binding.h).
+You can see interface of the layer in [iotjs_binding.h](../../src/iotjs_binding.h).
 
 ## iotjs_jval_t
 
@@ -82,7 +82,7 @@ You may write code like this:
   iotjs_jval_t* jobject = (iotjs_jval_t*)malloc(sizeof(iotjs_jval_t)); // Not allowed
 ```
 
-Unfortunately, we strongly do not recommend that kind of pattern. We treat pointer-types variables in special way. (See [Validated Struct](Inside-IoT.js-Validated-Struct) for more details.)
+Unfortunately, we strongly do not recommend that kind of pattern. We treat pointer-types variables in special way. (See [Validated Struct](Inside-IoT.js-Validated-Struct.md) for more details.)
 
 To achieve your wish, we recommend using `iotjs_jobjectwrap_t` for that purpose.
 `iotjs_jobjectwrap_t` is kind of weak pointer to a Javascript Object.
@@ -111,7 +111,7 @@ Whereas native handler does know that it is being called from Javascript (actual
 ## Embedding API
 
 Many Javascript engines these days provide embedding API. IoT.js uses the API to create [builtin module](#builtin) and [native handler](#native-handler). See following link if you want further information about the API:
- * [JerryScript API](https://samsung.github.io/jerryscript/API/)
+ * [JerryScript API](http://jerryscript.net/api-reference)
  * [Duktape API](http://duktape.org/api.html)
  * [V8 embedder's guide](https://developers.google.com/v8/embed)
  * [SpiderMonkey API](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey/JSAPI_reference)
@@ -125,7 +125,7 @@ You can read [libuv design document](http://docs.libuv.org/en/v1.x/design.html) 
 
 ## iotjs_handlewrap_t
 
-`iotjs_handlewrap_t` is to bind a Javascript object and a libuv handle(e.g. file descriptor) together.
+`iotjs_handlewrap_t` is to bind a Javascript object and a libuv handle (e.g. file descriptor) together.
 `iotjs_handlewrap_t` inherits `iotjs_jobjectwrap_t` since it is linked with a Javascript object.
 
 Unlike `iotjs_jobjectwrap_t`, `iotjs_jobjectwrap_t` increases RC for the Javascript object when an instance of it is created to prevent GC while the handle is alive. The reference counter will be decreased after the handle is closed, allowing GC.
@@ -145,7 +145,7 @@ Let's look at how asynchronous I/O are treated in IoT.js:
 7. Builtin after handler release `iotjs_reqwrap_t` by calling `iotjs_*reqwrap_dispatch()`
 
 `iotjs_reqwrap_t` does not inherits `iotjs_handlewrap_t` for wrapping the callback function object.
-Note that `HandleWrap` does not increase reference count of wrapping object. it does not guarantee guarantee liveness of the object even if the wrapper is alive.
+Note that `HandleWrap` does not increase reference count of wrapping object. It does not guarantee guarantee liveness of the object even if the wrapper is alive.
 
 On the other hand, `iotjs_reqwrap_t` increases the reference count for the callback function and decreases when it is being freed to guarantee the liveness of callback function during the request is ongoing.
 After request is finished and `iotjs_reqwrap_t` released by calling `iotjs_*reqwrap_dispatch()`, the callback function could be collected by GC when it need to be.
@@ -166,8 +166,8 @@ The process of IoT.js can be summarized as follow:
 2. Execute empty script
  * Create initial Javascript context.
 3. Initialize builtin modules. 
- * Create builin modules including ['process'](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-Process).
-4. Evaluate ['iotjs.js'](https://github.com/Samsung/iotjs/blob/master/src/js/iotjs.js).
+ * Create builin modules including ['process'](../api/IoT.js-API-Process.md).
+4. Evaluate ['iotjs.js'](../../src/js/iotjs.js).
  * Generate entry function.
 5. Run the entry function passing 'process'.
  1. Initialize 'process' module.
@@ -179,7 +179,7 @@ The process of IoT.js can be summarized as follow:
 ## Builtin
 
 "Builtin" is Javascript objects fully implemented in C using [embedding API](#embedding-api).
-The list of builtin objects can be found at `MAP_MODULE_LIST` macro in ['iotjs_module.h'](https://github.com/Samsung/iotjs/blob/master/src/iotjs_module.h).
+The list of builtin objects can be found at `MAP_MODULE_LIST` macro in ['iotjs_module.h'](../../src/iotjs_module.h).
 
 Because methods of builtin modules are implemented as [native handler](#native-handler),
 are able to access underlying system using libuv, C/C++ library, and system call.
@@ -189,8 +189,8 @@ Builtin modules are initialized during [intializing step of IoT.js](#life-cycle-
 
 ## Native module
 
-The [basic modules and extended modules](https://github.com/Samsung/iotjs/wiki/IoT.js-API-Reference) provided by IoT.js are called 'native module' because it will be included IoT.js as binary format.(not as script).
-There is a [tool](https://github.com/Samsung/iotjs/blob/master/tools/js2c.py) that transfer Javascript script source file into C file.
+The [basic modules and extended modules](../api/IoT.js-API-reference.md) provided by IoT.js are called 'native module' because it will be included IoT.js as binary format.(not as script).
+There is a [tool](../../tools/js2c.py) that transfer Javascript script source file into C file.
 
 Usually a native module needs help from couple of [builtin](#builtin) modules which are implemented in C thus able to access underlying system.
 
@@ -203,12 +203,12 @@ _Note:_
 _It would be helpful to read [libuv design overview](http://docs.libuv.org/en/v1.x/design.html) to understand asynchronous I/O programming model if you are not familiar with it._
 
 _Note:_
-_In this section we will see simple file open example and relevant code segment. You can find the source files at ['iotjs.c'](https://github.com/Samsung/iotjs/blob/master/src/iotjs.c), [`iotjs_module_fs.c`](https://github.com/Samsung/iotjs/blob/master/src/module/iotjs_module_fs.c) and ['fs.js'](https://github.com/Samsung/iotjs/blob/master/src/js/fs.js)_
+_In this section we will see simple file open example and relevant code segment. You can find the source files at ['iotjs.c'](../../src/iotjs.c), [`iotjs_module_fs.c`](../../src/module/iotjs_module_fs.c) and ['fs.js'](../../src/js/fs.js)_
 
 
 IoT.js follows asynchronous I/O programming model proposed by libuv to perform non-blocking, single-threaded, asynchronous I/O.
 
-You can find main loop of the program at the file ['iotjs.c'](https://github.com/Samsung/iotjs/blob/master/src/iotjs.c) in the source tree. It looks like this:
+You can find main loop of the program at the file ['iotjs.c'](../../src/iotjs.c) in the source tree. It looks like this:
 
 ```c
   // Run event loop.
@@ -222,7 +222,7 @@ You can find main loop of the program at the file ['iotjs.c'](https://github.com
   } while (more);
 ```
 
-While running a IoT.js application, it could make requests for I/O operations using [IoT.js API](https://github.com/Samsung/iotjs/wiki/IoT.js-API-Reference).
+While running a IoT.js application, it could make requests for I/O operations using [IoT.js API](../api/IoT.js-API-reference.md).
 For example, You can write a code for opening 'hello.txt' file and printing file descriptor out like this:
 ```js
 fs.open('hello.txt', 'r', function(err, fd) {
@@ -250,7 +250,7 @@ And then next line of javascript program will be executed immediately without wa
 Thus in the above example 'requested' will be printed out right after file open request was made.
 
 If there were I/O requests, `uv_run()` in the main loop waits by polling the requests until at least one of the request processing were finished.
-When a result for a request was produced, internal part of libuv calls corresponding handler function(let it be after function) back. 
+When a result for a request was produced, internal part of libuv calls corresponding handler function (let it be after function) back.
 
 Usually, the after function retrieves I/O result and `iotjs_reqwrap_t` object from request data.
 And calling the javascript callback function with the result.

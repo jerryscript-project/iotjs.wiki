@@ -114,7 +114,7 @@ Starts listening and accepting connections on specified port and host.
 
 ## class: net.Socket
 
-net.Socket inherits [`Stream.Duplex`](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-Stream)
+net.Socket inherits [`Stream.Duplex`](IoT.js-API:-Stream.md)
 
 ### Constructor
 
