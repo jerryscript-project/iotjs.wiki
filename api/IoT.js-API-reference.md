@@ -1,6 +1,6 @@
 # IoT.js modules
 ## Basic API
-* [Assert](https://github.com/Samsung/iotjs/wiki/api/IoT.js-API:-Assert)
+* [Assert](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-Assert)
 * [Buffer](https://github.com/Samsung/iotjs/wiki/api/IoT.js-API:-Buffer)
 * [DNS](https://github.com/Samsung/iotjs/wiki/api/IoT.js-API:-DNS)
 * [Events](https://github.com/Samsung/iotjs/wiki/api/IoT.js-API:-Events)
