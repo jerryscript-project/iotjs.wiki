@@ -1,7 +1,7 @@
 Welcome to the IoT.js!
 
-* If you would like to try IoT.js, please check [Getting Started](help/Getting-Started.md).
-* If you would like to jump into IoT.js, please follow [Development Process](help/Development-Process.md) of IoT.js.
+* If you would like to try IoT.js, please check [Getting Started](help/Getting-Started).
+* If you would like to jump into IoT.js, please follow [Development Process](help/Development-Process) of IoT.js.
 
 ### IoT.js
 - Project Overview
