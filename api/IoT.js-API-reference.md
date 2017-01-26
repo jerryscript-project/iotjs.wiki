@@ -1,27 +1,27 @@
 # IoT.js modules
 ## Basic API
-* [Assert](IoT.js-API:-Assert)
-* [Buffer](IoT.js-API:-Buffer)
-* [DNS](IoT.js-API:-DNS)
-* [Events](IoT.js-API:-Events)
-* [File System](IoT.js-API:-File-System)
-* [HTTP](IoT.js-API:-HTTP)
-* [Module](IoT.js-API:-Module)
-* [Net](IoT.js-API:-Net)
-* [Process](IoT.js-API:-Process)
-* [Timers](IoT.js-API:-Timers)
+* [Assert](https://github.com/Samsung/iotjs/wiki/api/IoT.js-API:-Assert)
+* [Buffer](https://github.com/Samsung/iotjs/wiki/api/IoT.js-API:-Buffer)
+* [DNS](https://github.com/Samsung/iotjs/wiki/api/IoT.js-API:-DNS)
+* [Events](https://github.com/Samsung/iotjs/wiki/api/IoT.js-API:-Events)
+* [File System](https://github.com/Samsung/iotjs/wiki/api/IoT.js-API:-File-System)
+* [HTTP](https://github.com/Samsung/iotjs/wiki/api/IoT.js-API:-HTTP)
+* [Module](https://github.com/Samsung/iotjs/wiki/api/IoT.js-API:-Module)
+* [Net](https://github.com/Samsung/iotjs/wiki/api/IoT.js-API:-Net)
+* [Process](https://github.com/Samsung/iotjs/wiki/api/IoT.js-API:-Process)
+* [Timers](https://github.com/Samsung/iotjs/wiki/api/IoT.js-API:-Timers)
 
 ## Extended API
-* [(ADC)](IoT.js-API:-ADC)
+* [(ADC)](https://github.com/Samsung/iotjs/wiki/api/IoT.js-API:-ADC)
 * (BLE)
-* [(GPIO)](IoT.js-API:-GPIOd)
-* [(I2C)](IoT.js-API:-I2C)
-* [(PWM)](IoT.js-API:-PWM)
+* [(GPIO)](https://github.com/Samsung/iotjs/wiki/api/IoT.js-API:-GPIOd)
+* [(I2C)](https://github.com/Samsung/iotjs/wiki/api/IoT.js-API:-I2C)
+* [(PWM)](https://github.com/Samsung/iotjs/wiki/api/IoT.js-API:-PWM)
 * (SPI)
-* [(UART)](IoT.js-API:-UART)
-* [UDP/Datagram](IoT.js-API:-DGRAM)
+* [(UART)](https://github.com/Samsung/iotjs/wiki/api/IoT.js-API:-UART)
+* [UDP/Datagram](https://github.com/Samsung/iotjs/wiki/api/IoT.js-API:-DGRAM)
 
 ## Abstract interfaces
-* [Stream](IoT.js-API:-Stream)
+* [Stream](https://github.com/Samsung/iotjs/wiki/api/IoT.js-API:-Stream)
 
 *() not supported by node.js
