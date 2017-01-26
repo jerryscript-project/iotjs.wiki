@@ -4,7 +4,6 @@
 - Roadmap
 - [License](License)
 - [Governance](Governance)
-- [Releases](Releases)
 
 **Documentation**
 - [Developer's Guide](Developer's Guide)
