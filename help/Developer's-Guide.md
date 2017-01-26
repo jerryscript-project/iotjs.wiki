@@ -1,3 +1,3 @@
  - [Getting Started](Getting-Started)
  - [Developer Tutorial](Developer-Tutorial)
- - [IoT.js API Reference](../api/IoT.js-API-reference)
+ - [IoT.js API Reference](IoT.js-API-reference)

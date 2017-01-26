@@ -35,7 +35,7 @@ Many modern Javascript Engines come with [embedding API](#embedding-api) to prov
 You can think of Javascript binding layer as an interface between upper layer (IoT.js core) and  underlying Javascript engine.
 Although IoT.js only supports JerryScript for now, there will be a chance that we extend supporting Javascript engine (such as [Duktape](http://duktape.org/) or [V8](https://code.google.com/p/v8/)) in the future.
 For this reason, we want to keep the layer independent from a specific Javascript engine.
-You can see interface of the layer in [iotjs_binding.h](../../src/iotjs_binding.h).
+You can see interface of the layer in [iotjs_binding.h]](https://github.com/Samsung/iotjs/blob/master/src/iotjs_binding.h).
 
 ## iotjs_jval_t
 
@@ -167,7 +167,7 @@ The process of IoT.js can be summarized as follow:
  * Create initial Javascript context.
 3. Initialize builtin modules.
  * Create builin modules including ['process'](IoT.js-API-Process).
-4. Evaluate ['iotjs.js'](../../src/js/iotjs.js).
+4. Evaluate ['iotjs.js'](https://github.com/Samsung/iotjs/blob/master/src/js/iotjs.js).
  * Generate entry function.
 5. Run the entry function passing 'process'.
  1. Initialize 'process' module.
@@ -179,7 +179,7 @@ The process of IoT.js can be summarized as follow:
 ## Builtin
 
 "Builtin" is Javascript objects fully implemented in C using [embedding API](#embedding-api).
-The list of builtin objects can be found at `MAP_MODULE_LIST` macro in ['iotjs_module.h'](../../src/iotjs_module.h).
+The list of builtin objects can be found at `MAP_MODULE_LIST` macro in ['iotjs_module.h'](https://github.com/Samsung/iotjs/blob/master/src/iotjs_module.h).
 
 Because methods of builtin modules are implemented as [native handler](#native-handler),
 are able to access underlying system using libuv, C/C++ library, and system call.
@@ -190,7 +190,7 @@ Builtin modules are initialized during [intializing step of IoT.js](#life-cycle-
 ## Native module
 
 The [basic modules and extended modules](IoT.js-API-reference) provided by IoT.js are called 'native module' because it will be included IoT.js as binary format.(not as script).
-There is a [tool](../../tools/js2c.py) that transfer Javascript script source file into C file.
+There is a [tool](https://github.com/Samsung/iotjs/blob/master/tools/js2c.py) that transfer Javascript script source file into C file.
 
 Usually a native module needs help from couple of [builtin](#builtin) modules which are implemented in C thus able to access underlying system.
 
@@ -203,12 +203,12 @@ _Note:_
 _It would be helpful to read [libuv design overview](http://docs.libuv.org/en/v1.x/design.html) to understand asynchronous I/O programming model if you are not familiar with it._
 
 _Note:_
-_In this section we will see simple file open example and relevant code segment. You can find the source files at ['iotjs.c'](../../src/iotjs.c), [`iotjs_module_fs.c`](../../src/module/iotjs_module_fs.c) and ['fs.js'](../../src/js/fs.js)_
+_In this section we will see simple file open example and relevant code segment. You can find the source files at ['iotjs.c'](https://github.com/Samsung/iotjs/blob/master/src/iotjs.c), [`iotjs_module_fs.c`](https://github.com/Samsung/iotjs/blob/master/src/module/iotjs_module_fs.c) and ['fs.js'](https://github.com/Samsung/iotjs/blob/master/src/js/fs.js)_
 
 
 IoT.js follows asynchronous I/O programming model proposed by libuv to perform non-blocking, single-threaded, asynchronous I/O.
 
-You can find main loop of the program at the file ['iotjs.c'](../../src/iotjs.c) in the source tree. It looks like this:
+You can find main loop of the program at the file ['iotjs.c'](https://github.com/Samsung/iotjs/blob/master/src/iotjs.c) in the source tree. It looks like this:
 
 ```c
   // Run event loop.
