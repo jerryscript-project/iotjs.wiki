@@ -35,7 +35,7 @@ Many modern Javascript Engines come with [embedding API](#embedding-api) to prov
 You can think of Javascript binding layer as an interface between upper layer (IoT.js core) and  underlying Javascript engine.
 Although IoT.js only supports JerryScript for now, there will be a chance that we extend supporting Javascript engine (such as [Duktape](http://duktape.org/) or [V8](https://code.google.com/p/v8/)) in the future.
 For this reason, we want to keep the layer independent from a specific Javascript engine.
-You can see interface of the layer in [iotjs_binding.h]](https://github.com/Samsung/iotjs/blob/master/src/iotjs_binding.h).
+You can see interface of the layer in [iotjs_binding.h](https://github.com/Samsung/iotjs/blob/master/src/iotjs_binding.h).
 
 ## iotjs_jval_t
 
