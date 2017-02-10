@@ -10,7 +10,7 @@ Inside IoT.js
 * [libuv Binding](#libuv-binding)
   * iotjs_handlewrap_t
   * iotjs_reqwrap_t
-* [IoT.js Core](#iotjscoe)
+* [IoT.js Core](#iotjs-core)
   * Life cycle of IoT.js
   * Builtin
   * Native module
