@@ -8,3 +8,4 @@
 * chokobole
 * glistening
 * hs0225
+* daeyeon
