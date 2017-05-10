@@ -6,14 +6,14 @@
 - [Governance](Governance)
 
 **Documentation**
-- [Developer's Guide](Developer's Guide)
- - [Getting Started](Getting Started)
- - [Developer Tutorial](Developer Tutorial)
- - [IoT.js API Reference](IoT.js API Reference)
-- [Getting Involved](Getting Involved)
- - [Inside IoT.js](Inside IoT.js)
- - [Coding Style Guideline](Coding Style Guideline)
- - [Development Process](Development Process)
+- [Developer's Guide](Developer's-Guide)
+ - [Getting Started](Getting-Started)
+ - [Developer Tutorial](Developer-Tutorial)
+ - [IoT.js API Reference](IoT.js-API-Reference)
+- [Getting Involved](Getting-Involved)
+ - [Inside IoT.js](Inside-IoT.js)
+ - [Coding Style Guideline](Coding-Style-Guideline)
+ - [Development Process](Development-Process)
 
 
 **Development**
