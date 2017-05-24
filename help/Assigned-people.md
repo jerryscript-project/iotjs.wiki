@@ -9,3 +9,5 @@
 * glistening
 * hs0225
 * daeyeon
+* bzsolt
+* galpeter
