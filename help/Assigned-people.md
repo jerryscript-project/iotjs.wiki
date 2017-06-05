@@ -1,5 +1,5 @@
 #### Maintainers
-* akiss77 (integration)
+* akosthekiss (integration)
 * LaszloLango (integration)
 * zherczeg (Steering Committee)
 * yichoi (Steering Committee, Project main contact)
