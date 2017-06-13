@@ -18,7 +18,7 @@ This class allows reading analogue data from hardware pins.
 The hardware pins can be read from or written to, therefore they are called bidirectional IO pins. This module provides the reading part.
 
 On Nuttx, you have to know the number of pins that is defined on the target board module. For more information, please see the list below.
-  * [STM32F4-discovery](https://github.com/Samsung/iotjs/wiki/IoT.js-API-Stm32f4dis.md#adc-pin)
+  * [STM32F4-discovery](https://github.com/Samsung/iotjs/wiki/IoT.js-API-Stm32f4dis#adc-pin)
 
 
 ### new ADC()
