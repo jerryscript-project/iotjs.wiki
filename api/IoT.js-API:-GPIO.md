@@ -26,7 +26,7 @@ in the documentation of a given board.
 On Nuttx, the pin number is defined in target board
 module. For more information, please check the
 following list:
-[STM32F4-discovery](../targets/nuttx/stm32f4dis/IoT.js-API-Stm32f4dis.md#gpio-pin)
+[STM32F4-discovery](https://github.com/Samsung/iotjs/wiki/IoT.js-API-Stm32f4dis#gpio-pin)
 
 ## Class: GPIO
 
