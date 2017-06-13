@@ -28,7 +28,7 @@ Contributors are granted the following rights and responsibilities:
 * Responsibility to provide constructive advice whenever participating in discussions and in the review of contributions.
 
 #### Committer
-A _Committer_ is a Contributor who is also responsible for the maintenance of IoT.js source code.
+A _Committer_ is a Contributor who is also responsible for the maintenance of IoT.js source code. 
 
 Committers have the following rights and responsibilities, in addition to those listed for Contributors:
 * Right to set goals for the short and medium terms for the project being maintained, alongside the Maintainer.
@@ -41,18 +41,18 @@ Committers have the following rights and responsibilities, in addition to those 
 * Responsibility to participate in the quality verification and release process, when those happen.
 
 #### Maintainer
-A _Maintainer_ is a Contributor who is also responsible for knowing, directing and anticipating the needs of a given IoT.js source code.
+A _Maintainer_ is a Contributor who is also responsible for knowing, directing and anticipating the needs of a given IoT.js source code. 
 
 Maintainers have the following rights and responsibilities, in addition to those listed for Contributors and Committers:
 * right to set the overall organization of the source code of the project
 * right to participate in the decision-making of the project, in conjunction with the Committers.
-* Responsibility to ensure all contributions of the project have been reviewed within reasonable time.
+* Responsibility to ensure all contributions of the project have been reviewed within reasonable time. 
   - In the reviewing, only Maintainers can give binding scores(refer to [Approval Path for PR(Pull Request)](#approval-path-for-prpull-request))
 
 #### Selection of Committers and Maintainers
 
-A candidate for the Committer role should be one of the Contributors who has submitted at least 10 non-trivial patches in project and has shown characteristics consistent with the requirements of the Committer role.
-A candidate for the Maintainer role should be one of the Committers.
+A candidate for the Committer role should be one of the Contributors who has submitted at least 10 non-trivial patches in project and has shown characteristics consistent with the requirements of the Committer role. 
+A candidate for the Maintainer role should be one of the Committers. 
 To be a candidate for the Committer or Maintainer, a Contributor can self-nominate with proper evidences.
 
 The selection process should be achieved by consensus of the Contributors active in. If consensus cannot be achieved, Maintainers will make the decision by voting.

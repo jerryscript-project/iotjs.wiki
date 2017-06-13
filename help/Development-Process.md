@@ -59,11 +59,11 @@ The IoT.js Project development process is marked by the following highlights:
 * Check existing [IoT.js issues](https://github.com/Samsung/iotjs/issues) for the answer to your issue.
 Duplicating an issue slows you and others. Search through open and closed issues to see if the problem you are running into has already been addressed.
 * If necessary, [open a new issue](https://github.com/Samsung/iotjs/issues/new).
-  - Clearly describe the issue.
+  - Clearly describe the issue. 
      + What did you expect to happen?
      + What actually happened instead?
      + How can someone else recreate the problem?
   - Include system details(such as the hardware, library, and operating system you are using and their versions).
-  - Paste error output and logs in the issue or in a Gist(https://gist.github.com/).
+  - Paste error output and logs in the issue or in a Gist(https://gist.github.com/). 
 
 For more information about GitHub issues, refer to the [GitHub issues guidelines](https://guides.github.com/features/issues/).

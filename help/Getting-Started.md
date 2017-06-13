@@ -1,10 +1,10 @@
 ### Overview
-IoT.js is built based on JerryScript(lightweight JavaScript engine) and libuv for asynchronous I/O event handling.
+IoT.js is built based on **JerryScript** (lightweight JavaScript engine) and **libtuv** for asynchronous I/O event handling.
 
 #### Source repositories
 * IoT.js: https://github.com/Samsung/iotjs.git
-* JerryScript: https://github.com/Samsung/jerryscript.git
-* libuv: https://github.com/Samsung/libuv.git
+* JerryScript: https://github.com/jerryscript-project/jerryscript.git
+* libtuv: https://github.com/Samsung/libtuv.git
 
 ### Build script
 There is a script to help you build IoT.js called "[build.py](https://github.com/Samsung/iotjs/blob/master/tools/build.py)" in source repository.
@@ -31,7 +31,7 @@ Current supported platforms are **Linux and NuttX**
     * Intel Edison
     * (and your contributions including above plans)
 
-We will support the correct behavior of APIs for above environments. However, since IoT.js is targeting various kind IoT devices and platforms, single implementation cannot be the best practice for every environments. Therefore embedders should be in charge of optimization for their own environments. For more details on optimization, see the [Optimization Tips](https://github.com/Samsung/iotjs/blob/master/devs/Optimization-Tips) page.
+We will support the correct behavior of APIs for above environments. However, since IoT.js is targeting various kind IoT devices and platforms, single implementation cannot be the best practice for every environments. Therefore embedders should be in charge of optimization for their own environments. For more details on optimization, see the [Optimization Tips](Optimization-Tips) page.
 
 ### For Developers
 
@@ -53,6 +53,8 @@ start-from
 quiet=yes|no (default is yes)
 output-file
 skip-module
+output-coverage=yes|no (default is no)
+experimental=yes|no (default is no)
 ```
 
 To give options, please use two dashes '--' **once** before the option name as described in the following sections.
@@ -62,6 +64,8 @@ Options that may need explanations.
 * quiet: a flag that indicates if the driver suppresses console outputs of test case.
 * output-file: a file name where the driver leaves output.
 * skip-module: a module list to skip test of specific modules.
+* output-coverage: a flag that indicates wether coverage data should be written to disk
+* experimental: a flag that indicates if tests for experimental are needed
 
 ##### Options example
 
@@ -71,9 +75,15 @@ build/x86_64-linux/debug/bin/iotjs tools/check_test.js -- start-from=test_consol
 
 ##### To write a test case
 
-1. Write a test case inside test directory.
-2. List up a test case in **test/testsets.js**. (this procedure will be removed after ``fs.readDir[Sync]`` is implemented.)
-3. Set attributes on the test case if it needs in **attrs.js** where the directory of your test case belongs.
+Depend on the purpose of the test case (whether it's a positive or negative one), place it under `test/run_pass` or `test/run_fail` directory. The required external resources should be placed into `test/resources`.
+
+All test case files must be named in the following form `test_<module name>[_<functionallity].js` where `<module name>`
+should match one of the JS modules name in the IoT.js. If there is a test case which can not tied to a
+module (like some js features) then the `iotjs` name can be used as module name. It is important to
+correctly specify the module name as the test executor relies on that information.
+
+1. Write a test case and place it into the proper directory.
+2. List up the test case in [test/testsets.json](https://github.com/Samsung/iotjs/blob/master/test/testsets.json), and set attributes (timeout, skip, ...) on the test case if it needs.
 
 #### Advanced Topics
 You can refer to [Writing new IoT.js builtin module](Writing-New-Builtin-Module) and [Optimization Tips](Optimization-Tips) pages for detailed information.

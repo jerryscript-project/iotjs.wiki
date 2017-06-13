@@ -10,7 +10,7 @@ Inside IoT.js
 * [libuv Binding](#libuv-binding)
   * iotjs_handlewrap_t
   * iotjs_reqwrap_t
-* [IoT.js Core](#iotjs-core)
+* [IoT.js Core](#iotjscoe)
   * Life cycle of IoT.js
   * Builtin
   * Native module
@@ -166,7 +166,7 @@ The process of IoT.js can be summarized as follow:
 2. Execute empty script
  * Create initial Javascript context.
 3. Initialize builtin modules.
- * Create builin modules including ['process'](IoT.js-API-Process).
+ * Create builin modules including ['process'](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-Process).
 4. Evaluate ['iotjs.js'](https://github.com/Samsung/iotjs/blob/master/src/js/iotjs.js).
  * Generate entry function.
 5. Run the entry function passing 'process'.
@@ -182,7 +182,7 @@ The process of IoT.js can be summarized as follow:
 The list of builtin objects can be found at `MAP_MODULE_LIST` macro in ['iotjs_module.h'](https://github.com/Samsung/iotjs/blob/master/src/iotjs_module.h).
 
 Because methods of builtin modules are implemented as [native handler](#native-handler),
-are able to access underlying system using libuv, C/C++ library, and system call.
+are able to access underlying system using libuv, C library, and system call.
 Also, builtin modules could be used for optimizing performance of CPU bound routine or reduce binary size.
 
 Builtin modules are initialized during [intializing step of IoT.js](#life-cycle-of-iotjs) and released just before program terminates.
@@ -203,7 +203,7 @@ _Note:_
 _It would be helpful to read [libuv design overview](http://docs.libuv.org/en/v1.x/design.html) to understand asynchronous I/O programming model if you are not familiar with it._
 
 _Note:_
-_In this section we will see simple file open example and relevant code segment. You can find the source files at ['iotjs.c'](https://github.com/Samsung/iotjs/blob/master/src/iotjs.c), [`iotjs_module_fs.c`](https://github.com/Samsung/iotjs/blob/master/src/module/iotjs_module_fs.c) and ['fs.js'](https://github.com/Samsung/iotjs/blob/master/src/js/fs.js)_
+_In this section we will see simple file open example and relevant code segment. You can find the source files at ['iotjs.c'](https://github.com/Samsung/iotjs/blob/master/src/iotjs.c), [`iotjs_module_fs.c`](https://github.com/Samsung/iotjs/blob/master/src/modules/iotjs_module_fs.c) and ['fs.js'](https://github.com/Samsung/iotjs/blob/master/src/js/fs.js)_
 
 
 IoT.js follows asynchronous I/O programming model proposed by libuv to perform non-blocking, single-threaded, asynchronous I/O.

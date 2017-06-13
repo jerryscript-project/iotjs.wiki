@@ -13,11 +13,11 @@
 
 ## Extended API
 * [(ADC)](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-ADC)
-* (BLE)
+* [(BLE)](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-BLE)
 * [(GPIO)](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-GPIO)
 * [(I2C)](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-I2C)
 * [(PWM)](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-PWM)
-* (SPI)
+* [(SPI)] (https://github.com/Samsung/iotjs/wiki/IoT.js-API:-SPI)
 * [(UART)](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-UART)
 * [UDP/Datagram](https://github.com/Samsung/iotjs/wiki/IoT.js-API:-DGRAM)
 
