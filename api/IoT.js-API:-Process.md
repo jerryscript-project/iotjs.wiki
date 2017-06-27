@@ -2,14 +2,14 @@
 
 The following shows process module APIs available for each platform.
 
-|  | Linux<br/>(Ubuntu) | Raspbian<br/>(Raspberry Pi) | Nuttx<br/>(STM32F4-Discovery) |
+|  | Linux<br/>(Ubuntu) | Raspbian<br/>(Raspberry Pi) | NuttX<br/>(STM32F4-Discovery) |
 | :---: | :---: | :---: | :---: |
 | process.nextTick | O | O | O |
 | process.exit | O | O | O |
 | process.cwd | O | O | O |
 | process.chdir | O | O | O |
 
-※ On nuttx, you should pass absolute path to `process.chdir`.
+※ On NuttX, you should pass absolute path to `process.chdir`.
 
 # Process
 
@@ -46,7 +46,7 @@ process.argv.forEach(function(val, idx) {
 The `env` property returns an object containing a few environment variables.
 The following environment elements can be accessed:
 * `HOME`
-* `NODE_PATH` which is set to `/mnt/srdcard` on NuttX by default.
+* `IOTJS_PATH` which is set to `/mnt/sdcard` on NuttX by default.
 * `env` contains `'experimental'` if the IoT.js was build with experimental support.
 
 **Example**
