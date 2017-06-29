@@ -13,6 +13,6 @@ Welcome to the IoT.js!
 <br>
 
 
-### [Getting Started](Getting-Started) - Developer guide
-### [Getting Involved](Getting-involved)
+### [Getting Started](Getting-Started)
+### [Developer Guide](Getting-involved)
 ### Roadmap(TBD)
