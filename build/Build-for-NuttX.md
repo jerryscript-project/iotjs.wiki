@@ -1,4 +1,3 @@
-## Build IoT.js with NuttX
 
 ### Target board
 We work on STM32F4 board for NuttX and the detail of the reference board is well described at [STM32F4-discovery with BB](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1532/LN1199/PF255417).
