@@ -11,6 +11,7 @@ There is a script to help you build IoT.js called "[build.py](https://github.com
 
 ### Supported platforms
 Current supported platforms are **Linux and NuttX**
+
 OSX 10.10 as development host
 
 * [Build for Linux](Build-for-Linux): Ubuntu 14.04 is used as a base platform.
