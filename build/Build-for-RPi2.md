@@ -1,4 +1,3 @@
-## Build IoT.js with Raspberry Pi 2
 
 IoT.js supports two build types:
 
