@@ -1,18 +1,31 @@
 Welcome to the IoT.js!
 
-* If you would like to try IoT.js, please check [Getting Started](Getting-Started).
-* If you would like to jump into IoT.js, please follow [Development Process](Development-Process) of IoT.js.
-
-### IoT.js
-- Project Overview
 > IoT.js is a framework for "Internet of Things" built on
 > lightweight JavaScript interpreter ['JerryScript'](https://github.com/jerryscript-project/jerryscript)
 > and libtuv for event driven(non-blocking I/O model) similar to node.js.
 
+### IoT.js Wiki
+
+**About**
 - [License](License)
-<br>
+- [Governance](Governance)
 
+**[Getting Started](Getting-Started)**
+- [x86 / Linux](Build-for-x86-Linux)
+- [Raspberry Pi 2 / Linux](Build-for-RPi2-Linux)
+- [Stm32f4 / NuttX](Build-for-STM32F4-NuttX)
 
-### [Getting Started](Getting-Started)
-### [Developer Guide](Getting-involved)
-### Roadmap(TBD)
+**[Developer Guide](Developer's-Guide)**
+- [Development Process](Development-Process)
+- [Certificate of Origin](IoT.js-Developer's-Certificate-of-Origin-1.0)
+- [Test Guidelines](Test-Guidelines)
+- [Coding Style Guidelines](Coding-Style-Guidelines)
+- [API Document Guidelines](API-Document-Guidelines)
+- [Developer Tutorial](Developer-Tutorial)
+- [Advanced Development](Advanced-Development)
+- [IoT.js API Reference](https://github.com/Samsung/iotjs/blob/master/docs/api/IoT.js-API-reference.md)
+
+**Contributing**
+- [Patch Submission Process](Patch-Submission-Process)
+- [Community Guideline](Community-Guidelines)
+- [Assigned People](Assigned-People)

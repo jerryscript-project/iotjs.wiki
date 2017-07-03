@@ -1,23 +1,25 @@
 **[Home](Home)**
 
 **About**
-- Roadmap
 - [License](License)
-- [Governance](Governance)
+- [Governance](Covernance)
 
-**Documentation**
-- [Developer's Guide](Developer's-Guide)
-  - [Getting Started](Getting-Started)
-  - [Developer Tutorial](Developer-Tutorial)
-  - [IoT.js API Reference](https://github.com/Samsung/iotjs/blob/master/docs/api/IoT.js-API-reference.md)
-- [Getting Involved](Getting-Involved)
-  - [Inside IoT.js](Inside-IoT.js)
-  - [Coding Style Guideline](Coding-Style-Guideline)
-  - [Development Process](Development-Process)
+**[Getting Started](Getting-Started)**
+- [x86 / Linux](Build-for-x86-Linux)
+- [Raspberry Pi 2 / Linux](Build-for-RPi2-Linux)
+- [Stm32f4 / NuttX](Build-for-STM32F4-NuttX)
 
-
-**Development**
+**[Developer Guide](Developer's-Guide)**
+- [Development Process](Development-Process)
 - [Certificate of Origin](IoT.js-Developer's-Certificate-of-Origin-1.0)
-- [Development process](Development-Process)
-- [Community Guidelines](Community-Guidelines)
+- [Test Guidelines](Test-Guidelines)
+- [Coding Style Guidelines](Coding-Style-Guidelines)
+- [API Document Guidelines](API-Document-Guidelines)
+- [Developer Tutorial](Developer-Tutorial)
+- [Advanced Development](Advanced-Development)
+- [IoT.js API Reference](https://github.com/Samsung/iotjs/blob/master/docs/api/IoT.js-API-reference.md)
 
+**Contributing**
+- [Patch Submission Process](Patch-Submission-Process)
+- [Community Guideline](Community-Guidelines)
+- [Assigned People](Assigned-People)

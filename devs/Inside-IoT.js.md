@@ -1,6 +1,3 @@
-Inside IoT.js
-=============
-
 * [Design](#design)
 * [Javascript Binding](#javascript-binding)
   * iotjs_jval_t
