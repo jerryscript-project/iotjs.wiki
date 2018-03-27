@@ -5,8 +5,6 @@
 * yichoi (Steering Committee, Project main contact)
 
 #### Committers
-* chokobole
-* glistening
 * hs0225
 * daeyeon
 * bzsolt
@@ -15,3 +13,4 @@
 * knightburton
 * rtakacs
 * robertsipka
+* irishair7
