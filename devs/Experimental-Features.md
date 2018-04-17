@@ -13,12 +13,12 @@ You need to make IoT.js using our build script, ["build.py"](https://github.com/
  ```bash
  tools/build.py --experimental
 
- tools/build.py -e --iotjs-include-module experimental-module
+ tools/build.py -e --cmake-param=-DENABLE_MODULE_EXPERIMENTAL-MODULE=ON
 
  tools/build.py -e --config=build.experimental.config
  ```
 
- For selecting modules to be included, you need to notify the script where your modules exist. You can use `--iotjs-include-module` or `--config` option for that. For further information, please refer to [Writing Builtin JavaScript Module](https://github.com/Samsung/iotjs/blob/master/docs/devs/Writing-New-Builtin-Module.md#writing-builtin-javascript-module).
+ For selecting modules to be included, you need to notify the script where your modules exist. You can use `--iotjs-include-module` or `--config` option for that. For further information, please refer to [Writing Builtin JavaScript Module](https://github.com/Samsung/iotjs/blob/master/docs/devs/Writing-New-Builtin-Module#writing-builtin-javascript-module).
 
 ## Writing Code
 

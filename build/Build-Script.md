@@ -64,6 +64,14 @@ With given this option, build.py will generate IoT.js output as a library.
 ```
 
 --
+#### `--profile`
+With given this option, build.py will use the specified profile for the build.
+
+```
+./tools/build.py --profile=./profiles/minimal.profile
+```
+
+--
 #### `--target-arch`
 * `arm` | `x86` | `i686` | `x86_64` | `x64`
 
@@ -131,12 +139,12 @@ If you have multiple external include directoies, supply it with multiple use of
 ```
 
 --
-#### `--external-static-lib`
-Specify external static library that will be liked with IoT.js statically.
+#### `--external-lib`
+Specify external library that will be linked with IoT.js.
 
 If you have multiple such libraries, supply it with multiple use of this option;
 ```
-./tools/build.py --external-static-lib="libxxx.a"
+./tools/build.py --external-lib="libxxx"
 ```
 
 --
@@ -204,14 +212,6 @@ With given this option, tidy checking will not performed.
 ```
 
 --
-#### `--no-check-test`
-With given this option, unit test checking will not performed.
-
-```
-./tools/build.py --no-check-test
-```
-
---
 #### `--no-parallel-build`
 With given this option, compilation process will not run in parallel. In other words, executes `make` without `-j` option.
 
@@ -225,6 +225,14 @@ To build for nuttx os, nuttx home directory must be given.
 
 ```
 ./tools/build.py --target-os=nuttx --target-arch=arm --target-board=stm32f4dis --nuttx-home="..."
+```
+
+--
+#### `--run-test`
+With given this option, unit test checking will be performed.
+
+```
+./tools/build.py --run-test
 ```
 
 --
