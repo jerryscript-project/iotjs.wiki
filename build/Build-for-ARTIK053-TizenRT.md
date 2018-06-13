@@ -120,15 +120,19 @@ Hardware Flow Control : No
 After `Exit`, press an enter and the prompt should be available:
 
 ```bash
-TASH>> iotjs
-Usage: iotjs [options] {FILE | FILE.js} [arguments]
 TASH>>
 ```
-
 The following commands help to establish Internet connection on the device:
 
 ```bash
 TASH>> wifi startsta
 TASH>> wifi join <ssid> <password>
 TASH>> ifconfig wl1 dhcp
+```
+Finally, the `iotjs` build-in command can be executed:
+
+```bash
+TASH>> iotjs
+Usage: iotjs [options] {FILE | FILE.js} [arguments]
+TASH>>
 ```
