@@ -129,7 +129,7 @@ TASH>> wifi startsta
 TASH>> wifi join <ssid> <password>
 TASH>> ifconfig wl1 dhcp
 ```
-Finally, the `iotjs` build-in command can be executed:
+Finally, the `iotjs` built-in command can be executed:
 
 ```bash
 TASH>> iotjs
