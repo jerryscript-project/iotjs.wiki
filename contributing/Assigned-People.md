@@ -13,4 +13,3 @@
 * knightburton
 * rtakacs
 * robertsipka
-* irishair7
