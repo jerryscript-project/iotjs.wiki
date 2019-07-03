@@ -9,7 +9,6 @@
 * daeyeon
 * bzsolt
 * galpeter
-* haesik
 * knightburton
 * rtakacs
 * robertsipka
