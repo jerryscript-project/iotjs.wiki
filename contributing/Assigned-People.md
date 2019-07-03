@@ -2,7 +2,7 @@
 * akosthekiss (integration)
 * LaszloLango (integration)
 * zherczeg (Steering Committee)
-* yichoi (Steering Committee, Project main contact)
+* haesik (Steering Committee, Project main contact)
 
 #### Committers
 * hs0225
